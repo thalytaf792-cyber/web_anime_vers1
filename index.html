@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Bebas+Neue&family=Expletus+Sans:ital,wght@0,700;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lilita+One&family=Norican&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sekuya&display=swap" rel="stylesheet">
+
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(240, 235, 229);
+            
+            width: 100%;
+            
+            object-fit: cover;
+            margin: 0;
+            
+        }
+
+
+
+        .initial{
+            margin: 0;
+            padding: 0;
+            border: 0;
+            position:sticky;
+            
+            height: 2800px;
+            width: 100%;
+
+            background-image: url(37d9ea106defeff2819fe0ba26223e65.jpg);
+            background-position: top center;
+            background-repeat: no-repeat;
+            background-size: 100vw
+        }
+
+
+        .scrol_posters{
+        
+        display: grid;
+        grid-template-rows: repeat(10, 1fr);
+        gap: 30px;
+        height: 5000px;
+        }
+
+
+
+
+
+    .splide__list{
+        
+        display: flex;
+        width: min-content;
+        animation: scroll 12s linear infinite;
+  
+        }
+
+        @keyframes scroll{
+            from{
+                transform: translateX(0);
+            }
+            to{
+                transform: translateX(-50%);
+            }
+        }
+
+
+
+        li{
+
+            list-style: none;
+
+    }
+
+/*     .splide{
+            position: sticky;
+            display: flex;
+            width: max-content;
+            animation: scroll 12s linear infinite;
+        } */
+
+
+    ul{
+
+           
+            margin-top: 1500px;
+            
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 60px;
+            background-size: 100vw
+           
+        }
+
+
+/*         .notebook{
+ 
+            height: 4800px;
+
+           background-image: url("imagem-para_lista_de_sites.png");
+           background-size: contain;
+           background-repeat: no-repeat;
+           background-position: center;
+
+           display: flex;
+           align-items: center;
+           justify-content: center;
+
+
+        }
+
+    .sites_animes{
+    display: flex;
+    flex-direction: column; /* um embaixo do outro 
+    align-items: center; /* centraliza horizontalmente 
+    justify-content: center; /* centraliza verticalmente 
+    transform: translateY(-1000px); /* ocupa a tela toda 
+        
+        
+
+         font-family: "Averia Libre", system-ui;
+         font-weight: 400;
+         font-style: normal;
+         font-size: 60pt;
+
+    } */
+
+
+
+    ::-webkit-scrollbar {
+        display: none;
+    }
+
+    
+
+
+    </style>
+</head>
+
+<body>
+
+    <div class="initial">
+    </div>
+
+       <div class="notebook">
+        <div class="sites_animes">
+        <a href="https://animesonlinecc.to/" target="_blank" >Animes Online</a><br>
+        <a href="https://animesdigital.org/home/" target="_blank">Animes Digital</a><br>
+        <a href="https://sushianimes.com.br/" target="_blank">Sushi Animes</a><br>
+        <a href="https://goyabu.io/" target="_blank">Goyabu</a><br>
+        <a href="https://anmtv.com.br/" target="_blank">ANMTV</a><br>
+        <a href="https://animesbr.lat//" target="_blank">Animes BR</a>
+        
+        </div>  
+    </div>
+    
+
+    <div class="scrol_posters" id="Div_scrol_posters">
+
+        
+
+        <div class="splide">
+
+        <!---  <div class="splide__track"> --->
+                
+                <ul class="splide__list">
+
+
+        <li class="splide__slide"><div class="img_1"><img src="srcroll_img/469c2f990be158f2c956550048abee98.jpg" alt="spy x family" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_2"><img src="srcroll_img/6cdc88e2e5f9ebd47544928a2df284e1.jpg" alt="evangelion" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_3"><img src="srcroll_img/8c6ba331efdad866d06a969cfa10adfc.jpg" alt="banana fish" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_4"><img src="srcroll_img/72ad98ecbf78a0e8efc79d630854d9e2.jpg" alt="akira" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_5"><img src="srcroll_img/90e7873b927968bb0c1fa2e71a52eb2f.jpg" alt="hanako-kun" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_6"><img src="srcroll_img/602c3324c22d79479fb752a98a6e6452.jpg" alt="K-on" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_7"><img src="srcroll_img/c909cea43bd228ef0f90d79b0f0f2798.jpg" alt="Paprika" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_8"><img src="srcroll_img/e1ed3fdc6bcd991cf9d5139db826808c.jpg" alt="
+        Chainsaw Man" width="1300" height="1980"></div></li>
+        <li class="splide__slide"><div class="img_9"><img src="srcroll_img/e3e021f6d7d30e062f3492adc37d1414.jpg" alt="Demon slayer" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_10"><img src="srcroll_img/f92eb284411ebb498ec1e78a44bb9848.jpg" alt="Nana" width="1300" height="1980"></div></li>
+    
+        <li class="splide__slide"><div class="img_1"><img src="srcroll_img/469c2f990be158f2c956550048abee98.jpg" alt="spy x family" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_2"><img src="srcroll_img/6cdc88e2e5f9ebd47544928a2df284e1.jpg" alt="evangelion" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_3"><img src="srcroll_img/8c6ba331efdad866d06a969cfa10adfc.jpg" alt="banana fish" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_4"><img src="srcroll_img/72ad98ecbf78a0e8efc79d630854d9e2.jpg" alt="akira" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_5"><img src="srcroll_img/90e7873b927968bb0c1fa2e71a52eb2f.jpg" alt="hanako-kun" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_6"><img src="srcroll_img/602c3324c22d79479fb752a98a6e6452.jpg" alt="K-on" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_7"><img src="srcroll_img/c909cea43bd228ef0f90d79b0f0f2798.jpg" alt="Paprika" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_8"><img src="srcroll_img/e1ed3fdc6bcd991cf9d5139db826808c.jpg" alt="
+        Chainsaw Man" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_9"><img src="srcroll_img/e3e021f6d7d30e062f3492adc37d1414.jpg" alt="Demon slayer" width="1300" height="1980"></div></li>
+
+        <li class="splide__slide"><div class="img_10"><img src="srcroll_img/f92eb284411ebb498ec1e78a44bb9848.jpg" alt="Nana" width="1300" height="1980"></div></li>
+
+                </ul>
+            </div>
+         </div>
+    </div>
+
+   
+
+   
+
+
+
+
+<script src="javascrp.js">
+
+</script>
+    
+</body>
+</html>
