@@ -8,135 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Bebas+Neue&family=Expletus+Sans:ital,wght@0,700;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lilita+One&family=Norican&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sekuya&display=swap" rel="stylesheet">
 
     <title>Document</title>
-    <style>
-        body{
-            background-color: rgb(240, 235, 229);
-            
-            width: 100%;
-            
-            object-fit: cover;
-            margin: 0;
-            
-        }
-
-
-
-        .initial{
-            margin: 0;
-            padding: 0;
-            border: 0;
-            position:sticky;
-            
-            height: 2800px;
-            width: 100%;
-
-            background-image: url(37d9ea106defeff2819fe0ba26223e65.jpg);
-            background-position: top center;
-            background-repeat: no-repeat;
-            background-size: 100vw
-        }
-
-
-        .scrol_posters{
-        
-        display: grid;
-        grid-template-rows: repeat(10, 1fr);
-        gap: 30px;
-        height: 5000px;
-        }
-
-
-
-
-
-    .splide__list{
-        
-        display: flex;
-        width: min-content;
-        animation: scroll 12s linear infinite;
-  
-        }
-
-        @keyframes scroll{
-            from{
-                transform: translateX(0);
-            }
-            to{
-                transform: translateX(-50%);
-            }
-        }
-
-
-
-        li{
-
-            list-style: none;
-
-    }
-
-/*     .splide{
-            position: sticky;
-            display: flex;
-            width: max-content;
-            animation: scroll 12s linear infinite;
-        } */
-
-
-    ul{
-
-           
-            margin-top: 1500px;
-            
-            display: grid;
-            grid-template-columns: repeat(10, 1fr);
-            gap: 60px;
-            background-size: 100vw
-           
-        }
-
-
-/*         .notebook{
- 
-            height: 4800px;
-
-           background-image: url("imagem-para_lista_de_sites.png");
-           background-size: contain;
-           background-repeat: no-repeat;
-           background-position: center;
-
-           display: flex;
-           align-items: center;
-           justify-content: center;
-
-
-        }
-
-    .sites_animes{
-    display: flex;
-    flex-direction: column; /* um embaixo do outro 
-    align-items: center; /* centraliza horizontalmente 
-    justify-content: center; /* centraliza verticalmente 
-    transform: translateY(-1000px); /* ocupa a tela toda 
-        
-        
-
-         font-family: "Averia Libre", system-ui;
-         font-weight: 400;
-         font-style: normal;
-         font-size: 60pt;
-
-    } */
-
-
-
-    ::-webkit-scrollbar {
-        display: none;
-    }
-
-    
-
-
-    </style>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -212,10 +84,40 @@
                 </ul>
             </div>
          </div>
-    </div>
 
+    </div>
+<h1></h1>
+
+    <p>Fantasia</p>
+    <div id="scroll_film"></div>
+   <div class="list_anim" id="list_anim" >
+    
+    <button onclick="click_1_tras()"> </button>
+    <div class="list_anim_img"><img src="fils_animes/07de152c45a1688568345799cdd0bda2.jpg" alt="" width="1000px"></div>
+    <div class="list_anim_img"><img src="fils_animes/0e6d6cbd5910a6f358d3db4e0e7e41ff.jpg" alt="" width="940px" ></div>
+    <div class="list_anim_img"><img src="fils_animes/0fd1d10db896febdef29e4e535a2b4fe.jpg" alt="" width="1000px"></div>
+    <div class="list_anim_img"><img src="fils_animes/15446c2aaf934de1b0adcf3d326b9082.jpg" alt="" width="890px"></div>
+    <div class="list_anim_img"><img src="fils_animes/1a20ead1cecfd4aebb3e8fb2a7689e01.jpg" alt="" width="980px"></div>
+    <div class="list_anim_img"><img src="fils_animes/1e783a4945e65108eb9241d56a4657f1.jpg" alt="" width="1060px"></div>
+    <!-- <img src="fils_animes/1f025ed094bd6e156df9589f4c3b80fe.jpg" alt="" width="1000px"> -->
+    <div class="list_anim_img"><img src="fils_animes/346aba6139bf25f75180a5588bc11c1c.jpg" alt="" width="945px"></div>
+    <div class="list_anim_img"><img src="fils_animes/368b62943de5f4e5e2c92462f4f1c910.jpg" alt="" width="1010px"></div>
+    <button  onclick="click_1_frent()"> </button>
+   </div>
    
 
+   <div class="list_anim_2" id="list_anim_2" >
+    <button onclick="click_1_tras()"> </button>
+    <div class="list_anim_img"><img src="fils_animes/3b71d5604e625607225bb06248c20508.jpg" alt="" width="950px"></div>
+    <div class="list_anim_img"><img src="fils_animes/42b93401eb7931f7f14c4d097475f671.jpg" alt="" width="1000px"></div>
+    <div class="list_anim_img"><img src="fils_animes/481e57adfef922488a4949eaac031e75.jpg" alt="" width="930px"></div>
+    <div class="list_anim_img"><img src="fils_animes/62051052d65fdb3c5afdf0ed8c92855e.jpg" alt="" width="1020px"></div>
+    <div class="list_anim_img"><img src="fils_animes/64421ed5caf31a3d4ffd596b3c6c3eb2.jpg" alt="" width="930px"></div>
+    <div class="list_anim_img"><img src="fils_animes/68682568426a20f44139140f59839027.jpg" alt="" width="930px"></div>
+    <div class="list_anim_img"><img src="fils_animes/1f025ed094bd6e156df9589f4c3b80fe.jpg" alt="" width="980px"></div>
+    <div class="list_anim_img"><img src="fils_animes/73ede9a24a7ac237bc4367ec19317635.jpg" alt="" width="930px"></div>
+    <button  onclick="click_1_frent()"> </button>
+   </div>
    
 
 
