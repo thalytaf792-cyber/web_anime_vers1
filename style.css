@@ -23,7 +23,100 @@
             background-position: top center;
             background-repeat: no-repeat;
             background-size: 100vw
+
+            
         }
+
+        
+
+        .botao_avanc{
+            
+            background-image: url(imagen_animes/93de73ff1c96a72ce7f2878dba9207b9.jpg);
+
+            background-image: url();
+
+            transform:  translateY(1300px) translateX(9600px);
+            border-radius: 140px;
+
+            width: 24px;
+            padding: 120px;
+        }
+
+        .botao_retroc{
+            transform: translateY(1300px) translateX(60px);
+            border-radius: 140px; 
+
+            width: 24px;
+            padding: 120px;
+        }
+
+         .botao_avanc_2{
+            
+            background-image: url(imagen_animes/93de73ff1c96a72ce7f2878dba9207b9.jpg);
+
+            background-image: url();
+
+            transform:  translateY(1300px) translateX(9600px);
+            border-radius: 140px;
+
+            width: 24px;
+            padding: 120px;
+        }
+
+        .botao_retroc_2{
+            transform: translateY(1300px) translateX(60px);
+            border-radius: 140px; 
+
+            width: 24px;
+            padding: 120px;
+        }
+
+
+         .botao_avanc_3{
+            
+            background-image: url(imagen_animes/93de73ff1c96a72ce7f2878dba9207b9.jpg);
+
+            background-image: url();
+
+            transform:  translateY(1300px) translateX(9600px);
+            border-radius: 140px;
+
+            width: 24px;
+            padding: 120px;
+        }
+
+        .botao_retroc_3{
+            transform: translateY(1300px) translateX(60px);
+            border-radius: 140px; 
+
+            width: 24px;
+            padding: 120px;
+        }
+
+
+         .botao_avanc_4{
+            
+            background-image: url(imagen_animes/93de73ff1c96a72ce7f2878dba9207b9.jpg);
+
+            background-image: url();
+
+            transform:  translateY(1300px) translateX(9600px);
+            border-radius: 140px;
+
+            width: 24px;
+            padding: 120px;
+        }
+
+        .botao_retroc_4{
+            transform: translateY(1300px) translateX(60px);
+            border-radius: 140px; 
+
+            width: 24px;
+            padding: 120px;
+        }
+
+
+        
 
 
         .scrol_posters{
